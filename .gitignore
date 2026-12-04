@@ -1,0 +1,35 @@
+# OS & System
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Logs & Temp
+*.log
+logs/
+tmp/
+temp/
+
+# Dependencies & Build Outputs
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+out/
+bin/
+obj/
